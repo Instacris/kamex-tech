@@ -3,11 +3,12 @@
 	<head>
 		<!-- Íconos de interfaz basados en Lucide (lucide.dev), licencia ISC -->
 		<meta charset="UTF-8" />
-		<link rel="icon" type="image/png" href="favicon.png?v=3" />
+		<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=4" />
+		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<meta name="theme-color" content="#08090c" />
 		<title>Diseño de Páginas Web en Chile | KAMEX Tech</title>
-		<meta name="description" content="Diseño y desarrollo de páginas web profesionales en Santiago, Chile. Sitios para restaurantes, tiendas y negocios desde $280.000 o $25.000 al mes. Cotiza por WhatsApp." />
+		<meta name="description" content="Diseño y desarrollo de páginas web en Santiago, Chile, para restaurantes, tiendas y negocios: desde $280.000 o $25.000 al mes. Cotiza por WhatsApp." />
 		<link rel="canonical" href="https://kamextech.vercel.app/" />
 		<!-- Verificación de Google Search Console (cuenta contacto.kamextech): no borrar -->
 		<meta name="google-site-verification" content="o0Ef3kMPpXym2l4PM1Xxe7JGtw3QnZg35edq6z-z3ro" />
@@ -16,8 +17,8 @@
 		<meta property="og:locale" content="es_CL" />
 		<meta property="og:url" content="https://kamextech.vercel.app/" />
 		<meta property="og:title" content="Diseño de Páginas Web en Chile | KAMEX Tech" />
-		<meta property="og:description" content="Diseño y desarrollo de páginas web profesionales en Santiago, Chile. Sitios para restaurantes, tiendas y negocios desde $280.000 o $25.000 al mes. Cotiza por WhatsApp." />
-		<meta property="og:image" content="https://kamextech.vercel.app/og-imagen.jpg" />
+		<meta property="og:description" content="Diseño y desarrollo de páginas web en Santiago, Chile, para restaurantes, tiendas y negocios: desde $280.000 o $25.000 al mes. Cotiza por WhatsApp." />
+		<meta property="og:image" content="https://kamextech.vercel.app/og-imagen.jpg?v=2" />
 		<meta property="og:image:width" content="1200" />
 		<meta property="og:image:height" content="630" />
 		<meta name="twitter:card" content="summary_large_image" />
@@ -100,7 +101,9 @@
 		<link rel="preconnect" href="https://fonts.googleapis.com">
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Bricolage+Grotesque:wght@600;700;800&display=swap" rel="stylesheet">
-		<link rel="stylesheet" href="styles.css?v=22">
+		<link rel="stylesheet" href="styles.css?v=23">
+		<!-- Primera captura de la cinta: es lo más grande de la primera pantalla en el celular -->
+		<link rel="preload" as="image" href="Imagenes%20portafolio/SieteCapas.webp" type="image/webp" fetchpriority="high">
 	</head>
 	<body>
 		<!-- El flujo de código decorativo lo genera script.js (mismo en todas las páginas) -->
@@ -140,7 +143,7 @@
 							<span class="gradient-text">Creativo</span>
 						</h1>
 						<p class="hero-subtitle">
-							Creamos tu página web moderna, responsiva y optimizada que impulsa tu negocio al siguiente nivel.
+							Páginas web para restaurantes, tiendas y negocios de Santiago, desde <span data-precio="planes.basico.desarrollo">$280.000</span> en un pago o <span data-precio="planes.basico.mensual">$25.000</span> al mes. Una página de presentación queda lista en 5 a 10 días.
 						</p>
 						<div class="hero-buttons">
 							<a href="#servicios" class="btn btn-primary">Ver Planes</a>
@@ -170,125 +173,125 @@
 				<div class="loop-viewport">
 					<div class="loop-track">
 						<a href="/portfolio#siete-capas" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/SieteCapas.jpg');"></div>
-							<span class="loop-label">Siete Capas <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/SieteCapas.webp" alt="" width="900" height="563" fetchpriority="high" decoding="async">
+							<span class="loop-label">Siete Capas</span>
 						</a>
 						<a href="/portfolio#brasa-burger" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/BrasaBurger.jpg');"></div>
-							<span class="loop-label">Brasa Burger <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/BrasaBurger.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Brasa Burger</span>
 						</a>
 						<a href="/portfolio#cultivo" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Cultivo.jpg');"></div>
-							<span class="loop-label">Cultivo · Yogurt <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Cultivo.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Cultivo · Yogurt</span>
 						</a>
 						<a href="/portfolio#arcade-bar" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/ArcadeBar.png');"></div>
-							<span class="loop-label">Arcade Bar <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/ArcadeBar.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Arcade Bar</span>
 						</a>
 						<a href="/portfolio#chill-office" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/ChillOffice.jpg');"></div>
-							<span class="loop-label">Chill Office <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/ChillOffice.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Chill Office</span>
 						</a>
 						<a href="/portfolio#akane" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Akane.jpg');"></div>
-							<span class="loop-label">AKANE · Sushi Bar <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Akane.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">AKANE · Sushi Bar</span>
 						</a>
 						<a href="/portfolio#vetalia" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Vetalia.jpg');"></div>
-							<span class="loop-label">Vetalia · Veterinaria <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Vetalia.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Vetalia · Veterinaria</span>
 						</a>
 						<a href="/portfolio#encanto-eje-cafetero" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/EncantoEjeCafetero.jpg');"></div>
-							<span class="loop-label">Encanto Eje Cafetero <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/EncantoEjeCafetero.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Encanto Eje Cafetero</span>
 						</a>
 						<a href="/portfolio#copo-y-cuchara" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/CopoYCuchara.jpg');"></div>
-							<span class="loop-label">Copo &amp; Cuchara <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/CopoYCuchara.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Copo &amp; Cuchara</span>
 						</a>
 						<a href="/portfolio#casa-belmar" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/CasaBelmar.jpg');"></div>
-							<span class="loop-label">Casa Belmar · Joyería <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/CasaBelmar.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Casa Belmar · Joyería</span>
 						</a>
 						<a href="/portfolio#escarcha" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Escarcha.jpg');"></div>
-							<span class="loop-label">Escarcha · Armado de PC <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Escarcha.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Escarcha · Armado de PC</span>
 						</a>
 						<a href="/portfolio#overdrive" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Overdrive.jpg');"></div>
-							<span class="loop-label">Overdrive <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Overdrive.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Overdrive</span>
 						</a>
 						<a href="/portfolio#bodega" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Bodega.jpg');"></div>
-							<span class="loop-label">Bodega · Gestión <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Bodega.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Bodega · Gestión</span>
 						</a>
 						<a href="/portfolio#plantel" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Plantel.jpg');"></div>
-							<span class="loop-label">Plantel · Personal <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Plantel.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Plantel · Personal</span>
 						</a>
 						<a href="/portfolio#ferreteria-el-galpon" class="loop-card">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Ferreteria.jpg');"></div>
-							<span class="loop-label">Ferretería EL GALPÓN <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Ferreteria.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Ferretería EL GALPÓN</span>
 						</a>
 						<!-- Copia para que el loop sea infinito y sin cortes -->
 						<a href="/portfolio#siete-capas" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/SieteCapas.jpg');"></div>
-							<span class="loop-label">Siete Capas <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/SieteCapas.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Siete Capas</span>
 						</a>
 						<a href="/portfolio#brasa-burger" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/BrasaBurger.jpg');"></div>
-							<span class="loop-label">Brasa Burger <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/BrasaBurger.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Brasa Burger</span>
 						</a>
 						<a href="/portfolio#cultivo" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Cultivo.jpg');"></div>
-							<span class="loop-label">Cultivo · Yogurt <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Cultivo.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Cultivo · Yogurt</span>
 						</a>
 						<a href="/portfolio#arcade-bar" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/ArcadeBar.png');"></div>
-							<span class="loop-label">Arcade Bar <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/ArcadeBar.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Arcade Bar</span>
 						</a>
 						<a href="/portfolio#chill-office" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/ChillOffice.jpg');"></div>
-							<span class="loop-label">Chill Office <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/ChillOffice.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Chill Office</span>
 						</a>
 						<a href="/portfolio#akane" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Akane.jpg');"></div>
-							<span class="loop-label">AKANE · Sushi Bar <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Akane.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">AKANE · Sushi Bar</span>
 						</a>
 						<a href="/portfolio#vetalia" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Vetalia.jpg');"></div>
-							<span class="loop-label">Vetalia · Veterinaria <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Vetalia.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Vetalia · Veterinaria</span>
 						</a>
 						<a href="/portfolio#encanto-eje-cafetero" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/EncantoEjeCafetero.jpg');"></div>
-							<span class="loop-label">Encanto Eje Cafetero <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/EncantoEjeCafetero.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Encanto Eje Cafetero</span>
 						</a>
 						<a href="/portfolio#copo-y-cuchara" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/CopoYCuchara.jpg');"></div>
-							<span class="loop-label">Copo &amp; Cuchara <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/CopoYCuchara.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Copo &amp; Cuchara</span>
 						</a>
 						<a href="/portfolio#casa-belmar" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/CasaBelmar.jpg');"></div>
-							<span class="loop-label">Casa Belmar · Joyería <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/CasaBelmar.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Casa Belmar · Joyería</span>
 						</a>
 						<a href="/portfolio#escarcha" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Escarcha.jpg');"></div>
-							<span class="loop-label">Escarcha · Armado de PC <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Escarcha.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Escarcha · Armado de PC</span>
 						</a>
 						<a href="/portfolio#overdrive" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Overdrive.jpg');"></div>
-							<span class="loop-label">Overdrive <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Overdrive.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Overdrive</span>
 						</a>
 						<a href="/portfolio#bodega" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Bodega.jpg');"></div>
-							<span class="loop-label">Bodega · Gestión <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Bodega.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Bodega · Gestión</span>
 						</a>
 						<a href="/portfolio#plantel" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Plantel.jpg');"></div>
-							<span class="loop-label">Plantel · Personal <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Plantel.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Plantel · Personal</span>
 						</a>
 						<a href="/portfolio#ferreteria-el-galpon" class="loop-card" aria-hidden="true" tabindex="-1">
-							<div class="loop-img" style="background-image: url('Imagenes portafolio/Ferreteria.jpg');"></div>
-							<span class="loop-label">Ferretería EL GALPÓN <span class="arrow">→</span></span>
+							<img class="loop-img" src="Imagenes%20portafolio/Ferreteria.webp" alt="" width="900" height="563" loading="lazy" decoding="async">
+							<span class="loop-label">Ferretería EL GALPÓN</span>
 						</a>
 					</div>
 				</div>
@@ -298,41 +301,28 @@
 				<div class="container">
 					<div class="benefits-grid">
 						<button type="button" class="benefit-card" data-modal="tecnologias">
-							<div class="benefit-icon metal-gloss">
-								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
-							</div>
 							<h3>Tecnologías que Usamos</h3>
 							<p>Trabajamos con herramientas profesionales y actuales, no con plantillas genéricas.</p>
-							<span class="benefit-more">Ver herramientas <span class="arrow">→</span></span>
+							<span class="benefit-more">Ver herramientas</span>
 						</button>
 						<button type="button" class="benefit-card" data-modal="responsive">
-							<div class="benefit-icon metal-gloss">
-								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8"/><path d="M10 19v-3.96 3.15"/><path d="M7 19h5"/><rect width="6" height="10" x="16" y="12" rx="2"/></svg>
-							</div>
 							<h3>100% Responsivo</h3>
 							<p>Se ve perfecto en celular, tablet y computador. La mayoría de tus clientes vienen del móvil.</p>
-							<span class="benefit-more">Qué significa <span class="arrow">→</span></span>
+							<span class="benefit-more">Qué significa</span>
 						</button>
 						<button type="button" class="benefit-card highlight" data-modal="seguridad">
-							<span class="benefit-badge">★ Importante</span>
-							<div class="benefit-icon metal-gloss">
-								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
-							</div>
+							<span class="benefit-badge">Importante</span>
 							<h3>Hosting Seguro</h3>
 							<p>Tu sitio publicado en Hostinger: dominio, certificado HTTPS y respaldos incluidos.</p>
-							<span class="benefit-more">Ver seguridad <span class="arrow">→</span></span>
+							<span class="benefit-more">Ver seguridad</span>
 						</button>
 						<button type="button" class="benefit-card" data-modal="soporte">
-							<div class="benefit-icon metal-gloss">
-								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg>
-							</div>
 							<h3>Soporte Real</h3>
 							<p>Hablas directo con quien construye tu web, por WhatsApp. Sin call centers ni tickets.</p>
-							<span class="benefit-more">Cómo funciona <span class="arrow">→</span></span>
+							<span class="benefit-more">Cómo funciona</span>
 						</button>
 					</div>
 					<p class="hosting-note">
-						<span class="hosting-dot"></span>
 						Todos nuestros proyectos se publican en <strong>Hostinger</strong>, con dominio propio, certificado SSL y respaldos automáticos.
 					</p>
 				</div>
@@ -342,16 +332,13 @@
 				<div class="container">
 					<h2 class="section-title">Nuestros Planes</h2>
 					<div class="plans-badge-wrap">
-						<a href="/contacto" class="plans-badge">✦ Sitios que venden, no solo que se ven bonitos</a>
+						<a href="/contacto" class="plans-badge">Cotiza sin compromiso: te respondemos en menos de 24 horas hábiles</a>
 					</div>
 					<p class="section-subtitle">Dos formas de pagar el mismo sitio: con la <strong>opción A</strong> pagas el desarrollo una vez y queda a tu nombre; con la <strong>opción B</strong> no pagas desarrollo y lo usas por una mensualidad.</p>
 
 					<div class="plans-grid">
 						<div class="plan-card basic">
 							<div class="plan-header">
-								<div class="plan-icon">
-									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg>
-								</div>
 								<h3 class="plan-name">Plan Básico</h3>
 							</div>
 							<div class="plan-precios">
@@ -388,9 +375,6 @@
 						<div class="plan-card premium featured">
 							<div class="featured-badge">Más Popular</div>
 							<div class="plan-header">
-								<div class="plan-icon">
-									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"/></svg>
-								</div>
 								<h3 class="plan-name">Plan Premium</h3>
 							</div>
 							<div class="plan-precios">
@@ -427,9 +411,6 @@
 
 						<div class="plan-card custom">
 							<div class="plan-header">
-								<div class="plan-icon">
-									<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>
-								</div>
 								<h3 class="plan-name">Sistema a Medida</h3>
 								<p class="plan-tag">Para grandes cargas de datos</p>
 							</div>
@@ -537,7 +518,7 @@
 							<h3 class="pago-flexible__titulo">Opción A en cuotas</h3>
 							<p>¿Quieres que el sitio quede a tu nombre pero no tienes el monto completo? Pagas el desarrollo en cuotas mensuales hasta completar el valor. Conversamos el plan que te acomode.</p>
 						</div>
-						<a href="/contacto" class="pago-flexible__cta">Conversemos tu plan de pago <span class="arrow" aria-hidden="true">→</span></a>
+						<a href="/contacto" class="pago-flexible__cta">Conversemos tu plan de pago</a>
 					</div>
 
 					<p class="plans-note">Precios en pesos chilenos (CLP). <strong>Opción A:</strong> el desarrollo se inicia con el 50% y el saldo se paga contra entrega, o en cuotas si lo necesitas; el sitio queda a tu nombre y el alojamiento, el dominio y los cambios posteriores se cotizan según lo que necesites. <strong>Opción B:</strong> sin pago inicial; la mensualidad se cobra desde la publicación del sitio, con permanencia mínima de 12 meses, y puede pagarse anualmente (12 meses al precio de 10). Las soluciones con IA consideran un costo adicional según el uso.</p>
@@ -556,7 +537,7 @@
 							<span class="logo-accent">Tech</span>
 						</a>
 						<p class="footer-description">
-							Transformamos ideas en experiencias web extraordinarias.
+							Páginas web, menús digitales QR y sistemas de gestión para negocios de Chile. Trabajamos desde Santiago.
 						</p>
 					</div>
 					<div class="footer-section">
@@ -587,7 +568,6 @@
 		<div class="info-modal" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title" hidden>
 			<div class="info-modal-box">
 				<button type="button" class="info-modal-close" aria-label="Cerrar">&times;</button>
-				<div class="info-modal-icon metal-gloss" id="info-modal-icon"></div>
 				<h3 id="info-modal-title"></h3>
 				<div class="info-modal-body" id="info-modal-body"></div>
 			</div>
@@ -597,8 +577,8 @@
 			<svg viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.5c1.2.6 2.5.9 3.8.9 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22c-1.2 0-2.4-.3-3.5-.8l-.6-.3-4.9.9 1-4.7-.3-.6C6.6 18 6 16.5 6 15 6 9.5 10.5 5 16 5s10 4.5 10 10-4.5 10-10 10zm5.5-7.5c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2s-.8 1-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
 		</a>
 
-		<script src="fondo-lineas.js?v=2"></script>
-		<script src="precios.js?v=2"></script>
-		<script src="script.js?v=18"></script>
+		<script src="fondo-lineas.js?v=3" defer></script>
+		<script src="precios.js?v=2" defer></script>
+		<script src="script.js?v=19" defer></script>
 	</body>
 </html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <!-- Página 404 propia: Vercel la muestra en cualquier dirección que no exista,
+         por eso todas las rutas son absolutas (empiezan con /) -->
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png?v=4" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#08090c" />
+    <title>Página no encontrada | KAMEX Tech</title>
+    <meta name="description" content="Esta dirección no existe en el sitio de KAMEX Tech. Vuelve al inicio para ver los planes de páginas web o revisa el portafolio de proyectos." />
+    <meta name="robots" content="noindex" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Bricolage+Grotesque:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css?v=23">
+</head>
+<body>
+    <div class="background-animation"></div>
+
+    <header class="header">
+        <nav class="nav container">
+            <a href="/" class="logo">
+                <span class="logo-text">KAMEX</span>
+                <span class="logo-accent">Tech</span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="/" class="nav-link">Inicio</a></li>
+                <li><a href="/#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="/portfolio" class="nav-link">Portafolio</a></li>
+                <li><a href="/contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <button type="button" class="mobile-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </button>
+        </nav>
+    </header>
+
+    <div class="nav-backdrop" aria-hidden="true"></div>
+
+    <main>
+        <section class="error-404">
+            <div class="container">
+                <p class="error-404__codigo">Error 404</p>
+                <h1 class="section-title">Esta página no existe</h1>
+                <p class="section-subtitle">Puede que el enlace esté mal escrito o que la página se haya movido. Desde el inicio puedes ver los planes, o revisar los proyectos que hemos hecho.</p>
+                <div class="error-404__botones">
+                    <a href="/" class="btn btn-primary">Ir al inicio</a>
+                    <a href="/portfolio" class="btn btn-secondary">Ver el portafolio</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <a href="/" class="footer-logo">
+                        <span class="logo-text">KAMEX</span>
+                        <span class="logo-accent">Tech</span>
+                    </a>
+                    <p class="footer-description">
+                        Páginas web, menús digitales QR y sistemas de gestión para negocios de Chile. Trabajamos desde Santiago.
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <span class="footer-title">Enlaces</span>
+                    <ul class="footer-links">
+                        <li><a href="/">Inicio</a></li>
+                        <li><a href="/#servicios">Servicios</a></li>
+                        <li><a href="/portfolio">Portafolio</a></li>
+                        <li><a href="/contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <span class="footer-title">Contacto</span>
+                    <ul class="footer-links">
+                        <li>contacto.kamextech@gmail.com</li>
+                        <li>+56 9 4636 1974</li>
+                        <li>Santiago, Chile</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 KAMEX Tech. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/56946361974?text=Hola%20KAMEX%2C%20quiero%20cotizar%20una%20p%C3%A1gina%20web" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Escríbenos por WhatsApp">
+        <svg viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.5c1.2.6 2.5.9 3.8.9 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22c-1.2 0-2.4-.3-3.5-.8l-.6-.3-4.9.9 1-4.7-.3-.6C6.6 18 6 16.5 6 15 6 9.5 10.5 5 16 5s10 4.5 10 10-4.5 10-10 10zm5.5-7.5c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2s-.8 1-.9 1.1c-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.7-1-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+    </a>
+
+    <script src="/script.js?v=19" defer></script>
+</body>
+</html>

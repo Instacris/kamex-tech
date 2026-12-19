@@ -73,45 +73,8 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 
-    // Retraso escalonado para las tarjetas dentro de cada grilla
-    document.querySelectorAll('.benefits-grid, .plans-grid, .portfolio-grid-home, .portfolio-grid-full, .portfolio-showcase, .process-grid, .faq-list').forEach(parent => {
-        Array.from(parent.children).forEach((child, i) => {
-            child.dataset.revealDelay = Math.min(i * 90, 450);
-        });
-    });
-
-    // Animación de entrada al hacer scroll
-    const observerOptions = {
-      threshold: 0.1,
-      rootMargin: '0px 0px -50px 0px'
-    };
-
-    const observer = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const el = entry.target;
-          const delay = Number(el.dataset.revealDelay || 0);
-          el.style.transitionDelay = delay + 'ms';
-          el.style.opacity = '1';
-          el.style.transform = 'translateY(0)';
-          // Limpiar el delay y la transición para no ralentizar los efectos hover
-          setTimeout(() => {
-            el.style.transitionDelay = '';
-            el.style.transition = '';
-          }, 750 + delay);
-          observer.unobserve(el);
-        }
-      });
-    }, observerOptions);
-
-    if (!reducedMotion) {
-        document.querySelectorAll('.plan-card, .portfolio-item, .benefit-card, .contact-form-wrapper, .contact-info-item, .portfolio-item-full, .showcase-card, .process-step, .faq-item').forEach(el => {
-          el.style.opacity = '0';
-          el.style.transform = 'translateY(30px)';
-          el.style.transition = 'opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1)';
-          observer.observe(el);
-        });
-    }
+    // Las tarjetas ya no aparecen con fundido al hacer scroll: todo el
+    // contenido se ve de inmediato, sin esperar a que se anime.
 
     // Smooth scroll para anclas en la misma página
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -243,7 +206,6 @@ document.addEventListener('DOMContentLoaded', function() {
         const modalBox = infoModal.querySelector('.info-modal-box');
         const modalTitle = document.getElementById('info-modal-title');
         const modalBody = document.getElementById('info-modal-body');
-        const modalIcon = document.getElementById('info-modal-icon');
         const closeBtn = infoModal.querySelector('.info-modal-close');
         let lastFocused = null;
 
@@ -254,11 +216,6 @@ document.addEventListener('DOMContentLoaded', function() {
 
             modalTitle.textContent = data.title;
             modalBody.innerHTML = data.body;
-
-            // Reutiliza el mismo ícono de la tarjeta que se pulsó
-            modalIcon.textContent = '';
-            const srcIcon = sourceCard && sourceCard.querySelector('.benefit-icon svg');
-            if (srcIcon) modalIcon.appendChild(srcIcon.cloneNode(true));
 
             infoModal.hidden = false;
             // Forzar reflow para que la transición de entrada se vea
@@ -300,19 +257,8 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
 
-    // "¿Por qué una mensualidad?": entrada escalonada de las 4 tarjetas.
-    // Anima la propiedad `translate` (no `transform`) para no pisar el
-    // levantamiento del hover. Sin JS o con movimiento reducido quedan quietas.
-    const mensual = document.querySelector('.mensual');
-    if (mensual && !reducedMotion && 'IntersectionObserver' in window) {
-        mensual.querySelectorAll('.mensual-card').forEach((card, i) => card.style.setProperty('--orden', i));
-        mensual.classList.add('mensual--preparada');
-        new IntersectionObserver((entradas, obs) => {
-            if (!entradas.some(e => e.isIntersecting)) return;
-            mensual.classList.add('mensual--visible');
-            obs.disconnect();
-        }, { threshold: 0.15, rootMargin: '0px 0px -60px 0px' }).observe(mensual);
-    }
+    // "¿Por qué una mensualidad?": las 4 tarjetas se muestran de inmediato
+    // (antes entraban escalonadas al hacer scroll).
 
     // Inclinación 3D uniforme en todas las tarjetas (la misma de "Tu Web Increíble")
     if (window.matchMedia('(pointer: fine)').matches && !reducedMotion) {
